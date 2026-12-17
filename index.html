@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste Titanz Food Truck — Menu & Current Location</title>
+<meta name="description" content="Taste Titanz food truck menu, prices, current location, and open hours. We Bring The Flavor! Serving Central Florida, Davenport to Sanford.">
+<style>
+:root{--bg:#120d0b;--card:#1e1512;--gold:#f5b942;--orange:#ff7a1a;--red:#e63b2e;--text:#fff7ed;--muted:#d8c3b0;--green:#35d07f}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at top,#3a160d,#120d0b 55%);color:var(--text)}
+.wrap{max-width:980px;margin:auto;padding:24px 16px 48px}
+.hero{text-align:center;padding:28px 12px 10px}
+.logo{font-size:clamp(42px,9vw,82px);font-weight:900;letter-spacing:2px;color:var(--orange);text-shadow:0 0 24px rgba(255,90,0,.55);line-height:.95}
+.sub{letter-spacing:6px;font-weight:700;margin-top:8px}.tag{font-style:italic;color:var(--gold);font-size:22px;margin-top:10px}
+.status{background:linear-gradient(135deg,#2b170f,#1e1512);border:1px solid #6b3418;border-radius:20px;padding:22px;margin:24px 0;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.open{display:inline-block;background:var(--green);color:#062b18;font-weight:900;padding:7px 14px;border-radius:999px}
+.closed{background:var(--red);color:white}
+.status h2{margin:14px 0 6px;font-size:32px}.status p{color:var(--muted);font-size:18px;line-height:1.5;margin:6px 0}
+.btn{display:inline-block;margin:10px 8px 0 0;padding:13px 18px;border-radius:999px;background:var(--orange);color:white;text-decoration:none;font-weight:800}
+.btn.alt{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #4a2a1a;border-radius:18px;padding:20px}
+.card h3{color:var(--gold);letter-spacing:2px;margin:0 0 14px}
+.item{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.item:last-child{border-bottom:0}.price{font-weight:900;color:var(--gold);white-space:nowrap}
+.desc{color:var(--muted);font-size:14px;line-height:1.4;margin-top:3px}.note{color:var(--gold);font-weight:700;text-align:center;margin-top:14px}
+footer{text-align:center;color:var(--muted);line-height:1.7;margin-top:34px}footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+<div class="logo">TASTE TITANZ</div>
+<div class="sub">FOOD TRUCK</div>
+<div class="tag">We Bring The Flavor!</div>
+<p>Serving Central Florida — Davenport to Sanford</p>
+</header>
+
+<section class="status" aria-label="Current location">
+<span id="openBadge" class="open">OPEN NOW</span>
+<h2 id="place">Ascend Kindred Apartments</h2>
+<p id="address">2110 Bay Is Ln, Kissimmee, FL 34744</p>
+<p id="hours"><strong>Today:</strong> Thursday, December 17, 2026 · 5:00 PM – 9:00 PM</p>
+<p id="nextStop"></p>
+<a class="btn" id="directions" href="https://www.google.com/maps/search/?api=1&query=Ascend+Kindred+Apartments+2110+Bay+Is+Ln+Kissimmee+FL+34744" target="_blank" rel="noopener">Get Directions</a>
+<a class="btn alt" href="tel:+13213179205">Call 321-317-9205</a>
+</section>
+
+<section class="grid" aria-label="Menu">
+<article class="card"><h3>CHEESESTEAKS</h3>
+<div class="item"><div>Classic Cheesesteak<div class="desc">Grilled peppers &amp; onions. Cheese options: American, Provolone, or Sharp Cheddar.</div></div><div class="price">$19</div></div>
+</article>
+
+<article class="card"><h3>BURGERS</h3>
+<div class="item"><div>Classic Burger<div class="desc">Cheese, tomato, onion.</div></div><div class="price">$17</div></div>
+<div class="item"><div>Bacon Burger<div class="desc">Bacon + cheddar cheese.</div></div><div class="price">$19</div></div>
+<div class="note">Add Bacon +$3</div>
+</article>
+
+<article class="card"><h3>PLATTERS</h3>
+<div class="item"><div>Short Rib Stew<div class="desc">Rice, side salad, tostones.</div></div><div class="price">$18</div></div>
+<div class="item"><div>Chicharrones de Pollo<div class="desc">Served with tostones on the side.</div></div><div class="price">$15</div></div>
+<div class="item"><div>Pasteles<div class="desc">1 piece, rice and beans, side salad, tostones.</div></div><div class="price">$18</div></div>
+</article>
+
+<article class="card"><h3>EMPANADAS</h3>
+<div class="item"><div>Classic Beef &amp; Cheese</div><div class="price">$4</div></div>
+<div class="item"><div>Classic Chicken &amp; Cheese</div><div class="price">$4</div></div>
+<div class="item"><div>Sweet Plantain<div class="desc">Beef &amp; cheese.</div></div><div class="price">$5</div></div>
+</article>
+
+<article class="card"><h3>FREAK YO FRIES</h3>
+<div class="item"><div>Regular Fries</div><div class="price">$6</div></div>
+<div class="item"><div>Small Freak Fries<div class="desc">Cheese sauce, bacon, scallions.</div></div><div class="price">$11</div></div>
+<div class="item"><div>Loaded Freak Fries<div class="desc">Peppers, onions, Titan sauce, jalapeños, cheddar, bacon bits, sour cream, ranch.</div></div><div class="price">$17</div></div>
+<div class="note">Add Steak or Chicken +$6</div>
+</article>
+
+<article class="card"><h3>TACO MENU</h3>
+<div class="item"><div>3 Street Tacos<div class="desc">Chicken or Beef. Corn tortillas, Pico slaw, cilantro, avocado drizzle.</div></div><div class="price">$12</div></div>
+</article>
+
+<article class="card"><h3>WINGS</h3>
+<div class="item"><div>6 Wings with Fries<div class="desc">Flavors: Buffalo, Sweet Spicy Hawaiian, Garlic Parmesan.</div></div><div class="price">$15</div></div>
+</article>
+
+<article class="card"><h3>BURRITOS</h3>
+<div class="item"><div>Beef, beans and cheese</div><div class="price">$11</div></div>
+<div class="item"><div>Chicken, beans and cheese</div><div class="price">$11</div></div>
+<div class="item"><div>Supreme<div class="desc">Peppers, chicken, lettuce, tomato, onion, cheese, rice, beans, avocado drizzle, red and green sauce on side.</div></div><div class="price">$16</div></div>
+</article>
+
+<article class="card"><h3>QUESADILLAS</h3>
+<div class="item"><div>Cheese Only</div><div class="price">$7</div></div>
+<div class="item"><div>Add Beef or Chicken</div><div class="price">+$6</div></div>
+<div class="note">Meat options: Beef or Chicken</div>
+</article>
+
+<article class="card"><h3>DRINKS</h3>
+<div class="item"><div>Sodas &amp; Water<div class="desc">12 oz. canned drinks.</div></div><div class="price">$3</div></div>
+</article>
+</section>
+
+<footer>
+<strong>BOOK US FOR CATERING &amp; EVENTS!</strong><br>
+Phone: <a href="tel:+13213179205">321-317-9205</a> ·
+Email: <a href="mailto:tastetitanz@gmail.com">tastetitanz@gmail.com</a> ·
+Follow us @TasteTitanz
+</footer>
+</main>
+<script>
+fetch('location.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
+ if(!d)return;
+ const now=new Date(), open=new Date(d.opens_at), close=new Date(d.closes_at);
+ const isOpen=now>=open&&now<=close;
+ const badge=document.getElementById('openBadge');
+ badge.textContent=isOpen?'OPEN NOW':(now<open?'OPENING SOON':'CLOSED');
+ badge.classList.toggle('closed',!isOpen);
+ document.getElementById('place').textContent=d.place;
+ document.getElementById('address').textContent=d.address;
+ document.getElementById('hours').innerHTML='<strong>Hours:</strong> '+d.hours_text;
+ document.getElementById('nextStop').textContent=d.next_stop||'';
+ document.getElementById('directions').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(d.place+' '+d.address);
+}).catch(()=>{});
+</script>
+</body>
+</html>
